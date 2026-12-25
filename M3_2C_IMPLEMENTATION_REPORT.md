@@ -1,6 +1,6 @@
 # M3.2C — Thresholds, Stock Alerts and Explicit Database Upgrade
 
-Date: 2026-10-21 (Asia/Singapore). Base: local commit `d0633fd` plus the uncommitted, Codex-accepted M4A working tree. Implementation by Claude Code; not an independent acceptance. Nothing was committed, pushed or released. M3.2D was not started. Codex review is pending.
+Date: 2026-10-21 (Asia/Singapore). Base: local commit `d0633fd` plus the uncommitted, Codex-accepted M4A working tree. Implementation by AI assistant; not an independent acceptance. Nothing was committed, pushed or released. M3.2D was not started. Codex review is pending.
 
 > **Status after remediation (2026-10-21).** Codex review `M3_2C_CODEX_REVIEW.md` returned NO-GO with three P1 defects and two P2 items. They are repaired in the working tree; see `M3_2C_REMEDIATION_REPORT.md`. Statements below that the remediation changed are marked *[superseded]*. Current behaviour:
 > - **Schema 3.** It adds the source scope of alerts and evaluations. Upgrades from schema 1 or 2 are explicit and backed up; schema-2 alerts are attributed to their files.

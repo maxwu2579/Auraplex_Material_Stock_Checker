@@ -86,7 +86,7 @@ The export-specific suite now has **26 tests**, all passing. The final full suit
 
 The final follow-up code was also rebuilt in the same isolated scratch folder with PyInstaller. `smoke-cleanup/self_test.json` confirms `passed=true`, `frozen=true`, `result_verified=true`, successful export with provenance, `Cloud Not Verified`, unchanged-refresh snapshot behavior, and unchanged synthetic input hashes. Project/release build directories were not used.
 
-### Remaining P2 investigation / Claude Code handoff
+### Remaining P2 investigation / AI assistant handoff
 
 Google Drive I/O responsiveness remains unverified. Export still runs synchronously on the Tk main thread. A normal button export performs three verification requests (before the dialog, before staging, before publication), each with four ZIP-directory probes. These avoid workbook parsing and media reads but cannot guarantee that a cloud provider will return promptly.
 

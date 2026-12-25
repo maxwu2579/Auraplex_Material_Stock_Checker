@@ -93,7 +93,7 @@ Required disposition: implement the missing original scope or obtain an explicit
 - One worker plus one latest pending request; no stale-result restoration. Always show Cloud Not Verified; historical cache data never becomes current-stock verification.
 - Local read-only source files; no inventory edits, API, email, scheduling, M3.2D or M4B. Fault/migration tests use synthetic files and temporary databases only. Explicit backup/consent for schema upgrade; protect earlier M3.1/M3.2/M4A safeguards.
 
-## Repair handoff for Claude Code
+## Repair handoff for AI assistant
 
 Read this report plus the implementation/test reports and `DEVELOPMENT_ROADMAP.md`. Preserve the current uncommitted M4A, roadmap, review files and unrelated `audit_test_run.txt`.
 

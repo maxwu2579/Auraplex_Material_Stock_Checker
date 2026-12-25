@@ -1,6 +1,6 @@
 # M4A — Inventory History and Observed Changes
 
-Date: 2026-10-21 (Asia/Singapore). Base: local commit `d0633fd` (M3.2A/B). This report records implementation verification by Claude Code. It is not an independent acceptance. Nothing was committed, pushed or released, and M4B was not started. Codex review is pending.
+Date: 2026-10-21 (Asia/Singapore). Base: local commit `d0633fd` (M3.2A/B). This report records implementation verification by AI assistant. It is not an independent acceptance. Nothing was committed, pushed or released, and M4B was not started. Codex review is pending.
 
 ## What was built
 

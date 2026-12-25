@@ -28,7 +28,7 @@ All files and databases used for destructive or failure scenarios were synthetic
 
 This is implementation evidence for independent review, not a milestone acceptance or release claim. No commit, push, packaging or release was performed.
 
-## Claude review remediation — 2026-10-22
+## AI assistant review remediation — 2026-10-22
 
 P1-F1: quality counts are now separate for Storage and BOM. Each role without a published source version has null counts, rendered as unknown in the preview and preserved as null in the API facts. Known clean sources still have zero counts. NUMERIC_MATERIAL_ID is included separately for each role (also addresses P2-2).
 

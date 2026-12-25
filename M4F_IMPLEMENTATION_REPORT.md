@@ -28,7 +28,7 @@ The preview and AI response remain **UNVERIFIED / Cloud Not Verified**. AI outpu
 
 The implementation is ready for independent source review, not milestone acceptance or release. Verification used synthetic workbooks and temporary SQLite databases with fake API/key providers. No real API, company data, real Google Drive, packaged EXE, second PC or native high-DPI environment was used. Purchase-review suggestions and email notifications remain future M4F work.
 
-## Fact-accuracy remediation after Claude review
+## Fact-accuracy remediation after AI assistant review
 
 P1-F1: recorded issue counts now preserve role identity. Unsynchronised roles use null/unknown instead of zero, and numeric Material ID issues are counted for both roles (P2-2).
 

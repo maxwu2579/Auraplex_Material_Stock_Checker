@@ -91,7 +91,7 @@ Required repair:
 - M4A history worker fan-out remains the previously documented P2 outside this patch scope. Existing synchronous export responsiveness and deployment/physical DPI limitations remain open.
 - Numeric rules, zero/blank distinctions, duplicate handling and same-row threshold trial assumptions remain as reported. Business confirmation is still pending; this review does not convert trial thresholds into approved warehouse policy.
 
-## Bounded next repair task for Claude Code
+## Bounded next repair task for AI assistant
 
 Repair only **P1-R1 and P1-R2** above. Preserve the accepted source-scope, migration, provenance and filtering fixes. Read this file together with `M3_2C_CODEX_REVIEW.md`; the latter contains the original requirements reconstructed from the conversation and is now present in the repository.
 

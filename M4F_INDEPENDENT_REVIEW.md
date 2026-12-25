@@ -1,6 +1,6 @@
-# M4F first slice — Claude Code independent review
+# M4F first slice — AI assistant independent review
 
-Date: 2026-10-22. Reviewer: Claude Code (review only). No production code, tests, real workbook, real database, real API or packaging was touched; nothing was committed, pushed or released. `audit_test_run.txt` and all existing working-tree changes were left as found.
+Date: 2026-10-22. Reviewer: AI assistant (review only). No production code, tests, real workbook, real database, real API or packaging was touched; nothing was committed, pushed or released. `audit_test_run.txt` and all existing working-tree changes were left as found.
 
 ## Decision
 
@@ -18,8 +18,8 @@ This is the first M4F slice only (AI reports page, local daily/weekly aggregate 
 
 | Run | Result | Time | Log |
 |---|---|---|---|
-| `python -m unittest tests.test_m4f -v` | **18 passed** | 7.30 s | `%TEMP%\MRC_M4F_claude_review.txt` |
-| `python -m unittest tests.test_m4d tests.test_m4e` (authorization, cancel/Stop, basis-change, outbound-consent regressions; `assistant.py`/`providers.py` are shared) | **67 passed** | 17.08 s | `%TEMP%\MRC_M4F_claude_review_m4de.txt` |
+| `python -m unittest tests.test_m4f -v` | **18 passed** | 7.30 s | `%TEMP%\MRC_M4F_independent_review.txt` |
+| `python -m unittest tests.test_m4d tests.test_m4e` (authorization, cancel/Stop, basis-change, outbound-consent regressions; `assistant.py`/`providers.py` are shared) | **67 passed** | 17.08 s | `%TEMP%\MRC_M4F_independent_review_m4de.txt` |
 | Synthetic repro script (5 cases, temporary DB, fake keys/transport) | ran; findings below | 0.77 s | script: session scratchpad `m4f_review_repro.py` |
 
 `git diff --check` passed. **Not run:** M4C suite (the only `agent.py` change adds one failure code), the full suite, live API, packaging.

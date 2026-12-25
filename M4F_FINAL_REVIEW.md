@@ -1,6 +1,6 @@
 # M4F first slice — final review and bounded fixes
 
-Date: 2026-10-22. Reviewer/implementer: Claude Code. Baseline `HEAD` = `85f8a65` (M4E). M4F remains **uncommitted**. Existing working-tree changes, `M4F_CLAUDE_REVIEW.md` and `audit_test_run.txt` were kept. No real workbook, database, API key or API call, no dependency installed, no packaging, commit, push, release, e-mail or next milestone. The user's open demo window was not touched.
+Date: 2026-10-22. Reviewer/implementer: AI assistant. Baseline `HEAD` = `85f8a65` (M4E). M4F remains **uncommitted**. Existing working-tree changes, `M4F_INDEPENDENT_REVIEW.md` and `audit_test_run.txt` were kept. No real workbook, database, API key or API call, no dependency installed, no packaging, commit, push, release, e-mail or next milestone. The user's open demo window was not touched.
 
 ## Decision
 

@@ -1,4 +1,4 @@
-# Secondary-window localisation and window lifecycle — independent Claude review
+# Secondary-window localisation and window lifecycle — independent AI assistant review
 
 Date: 2026-10-23. Baseline: `ba8c9aa`, plus the uncommitted localisation and lifecycle changes.
 

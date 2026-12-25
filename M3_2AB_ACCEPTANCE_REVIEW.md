@@ -25,7 +25,7 @@ No new P0/P1 defect was identified in this focused source review and execution. 
 - Backups intentionally preserve old history and have no automatic expiry; logical deletion does not guarantee file shrinkage or secure erasure. No real user database was cleaned.
 - No real Drive mutation/cloud freshness, physical display scaling or second-PC validation was performed this turn. Local file checks remain point-in-time observations only.
 
-## Instructions for Claude Code — next bounded task
+## Instructions for AI assistant — next bounded task
 
 Work only in this project. Read this report and both M3.2 implementation reports first. Inspect Git status; preserve existing uncommitted changes and unrelated files.
 

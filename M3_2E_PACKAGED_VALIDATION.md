@@ -1,6 +1,6 @@
 # M3.2E E1 — Focused packaged validation
 
-2026-10-22, Asia/Singapore. Codex implementation verification; **not an independent audit**. User requested that the unresolved Windows native-restart behavior be retained for later Claude Code investigation and authorized moving forward. This run validates the existing application-managed retry alternative in a temporary EXE, without further production changes.
+2026-10-22, Asia/Singapore. Codex implementation verification; **not an independent audit**. User requested that the unresolved Windows native-restart behavior be retained for later AI assistant investigation and authorized moving forward. This run validates the existing application-managed retry alternative in a temporary EXE, without further production changes.
 
 ## Result and boundary
 

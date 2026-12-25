@@ -1,6 +1,6 @@
 # M4F second slice — local report delivery and e-mail drafts: implementation report
 
-Date: 2026-10-23. Implementer: Claude Code. **Uncommitted. Awaiting independent Codex review.** No commit, push, packaging, release, real API call, mail sending or next milestone. This slice is not M4F as a whole: purchase-review suggestions, real sending and automatic notifications remain.
+Date: 2026-10-23. Implementer: AI assistant. **Uncommitted. Awaiting independent Codex review.** No commit, push, packaging, release, real API call, mail sending or next milestone. This slice is not M4F as a whole: purchase-review suggestions, real sending and automatic notifications remain.
 
 ## Baseline of this round
 

@@ -1,6 +1,6 @@
 # M3.2A/B packaged acceptance (frozen EXE)
 
-Date: 2026-10-21 (Asia/Singapore). Scope: the uncommitted M3.2A/B working tree on top of `311a69a`, exercised as a frozen PyInstaller application. This was run by Claude Code as a bounded acceptance task. It is not an independent human audit. No production code was changed, no rebuild was made, and nothing was committed, pushed or released.
+Date: 2026-10-21 (Asia/Singapore). Scope: the uncommitted M3.2A/B working tree on top of `311a69a`, exercised as a frozen PyInstaller application. This was run by AI assistant as a bounded acceptance task. It is not an independent human audit. No production code was changed, no rebuild was made, and nothing was committed, pushed or released.
 
 ## Decision
 

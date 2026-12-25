@@ -1,6 +1,6 @@
 # M4A — Test Report
 
-Date: 2026-10-21. Run by Claude Code on the uncommitted M4A working tree (base `d0633fd`). All inputs are synthetic workbooks (`tests/fixtures.py`) and temporary SQLite databases under `TemporaryDirectory`. The real user database, real workbooks and Google Drive settings were not opened or changed. No destructive test touched real data.
+Date: 2026-10-21. Run by AI assistant on the uncommitted M4A working tree (base `d0633fd`). All inputs are synthetic workbooks (`tests/fixtures.py`) and temporary SQLite databases under `TemporaryDirectory`. The real user database, real workbooks and Google Drive settings were not opened or changed. No destructive test touched real data.
 
 ## Final results
 
@@ -52,7 +52,7 @@ A synthetic temporary database with duplicates, blank and text quantities, two S
 - At 960×600: all controls, the coverage notes, the full Data Status column, the paging line and the status were visible.
 - At 1280×720: correct, but the right and bottom edges were off-screen, because this 300% display has a logical work area of about 1280×680.
 
-Screenshots are in the Claude Code session scratchpad, not in the project.
+Screenshots are in the AI assistant session scratchpad, not in the project.
 
 ## Not executed (no pass claimed)
 

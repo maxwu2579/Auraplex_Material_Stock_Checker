@@ -83,7 +83,7 @@ Required repair:
 - Strict staleness, local-path disclosure in JSON, observation-date attribution, synchronous export outside this module and the earlier M4A worker limit remain documented limitations/follow-ups.
 - No M3.2D frozen EXE, real Drive, company data, second PC, Windows 10 or physical-DPI validation was performed.
 
-## Bounded repair handoff for Claude Code
+## Bounded repair handoff for AI assistant
 
 Read this report and the M3.2D implementation/test reports. Repair **P1-D1 and P1-D2**, retaining accepted M3.2C authorization/publication and source-isolation behavior. Do not alter inventory business rules, add notifications/scheduling/AI, migrate the real database or begin M3.2E.
 

@@ -1,6 +1,6 @@
 # M3.2C — Test Report
 
-Date: 2026-10-21. Run by Claude Code on the uncommitted working tree (base `d0633fd` + M4A + M3.2C). Automated tests use only synthetic workbooks (`tests/fixtures.py`) and temporary databases. Real-data checks were read-only, against temporary databases that were deleted afterwards.
+Date: 2026-10-21. Run by AI assistant on the uncommitted working tree (base `d0633fd` + M4A + M3.2C). Automated tests use only synthetic workbooks (`tests/fixtures.py`) and temporary databases. Real-data checks were read-only, against temporary databases that were deleted afterwards.
 
 > **Status after remediation (2026-10-21).** The figures below are the first M3.2C implementation run. After the Codex-review repair, the final full suite is **326 tests: 321 passed, 5 skipped, 0 failures (141.0 s)**: these 309 plus 17 new regression tests in `tests/test_m32c_remediation.py`. The existing `tests/test_m32c.py` was adapted to the concrete authorization API and schema 3 without weakening assertions (one bounded-history expectation now also keeps the referenced provenance row). Details, mutation evidence and real-data re-validation: `M3_2C_REMEDIATION_REPORT.md`.
 

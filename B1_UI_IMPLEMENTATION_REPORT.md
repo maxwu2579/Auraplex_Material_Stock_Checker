@@ -1,12 +1,12 @@
 # B1 「浅蓝工作台」 UI port and interface language: implementation report
 
-Date: 2026-10-23. Implementer: Claude Code. **Uncommitted, awaiting Codex review.** No commit, push, packaging, release, dependency installation, real data, real API call or e-mail sending. No further M4F work.
+Date: 2026-10-23. Implementer: AI assistant. **Uncommitted, awaiting Codex review.** No commit, push, packaging, release, dependency installation, real data, real API call or e-mail sending. No further M4F work.
 
 ## Baseline
 
 - Git before any edit: `HEAD = d545995` (M4F aggregate AI reports and local report delivery), working tree clean except `?? audit_test_run.txt`.
 - A snapshot was saved to `%TEMP%\MRC_B1_baseline\`. It holds `HEAD.txt`, `status.txt`, copies of `ui.py`, `assistant_ui.py`, `presentation.py` and all tests, and `sha256.txt`.
-- The design reference `C:\Dev\Auraplex-MSC-UI-Concepts\claude\` (b1.html, assets, README) was only read, never modified.
+- The design reference `C:\Dev\Auraplex-MSC-UI-Concepts\<dir>\` (b1.html, assets, README) was only read, never modified.
 
 ## What changed
 

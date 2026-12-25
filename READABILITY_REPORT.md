@@ -213,7 +213,7 @@ Total 24 · distinct Material IDs 23 · Storage snapshots 3 · source switches 1
 
 ### 截图检查
 
-- **截了哪些：** 共 9 张，保存在会话临时目录 `C:\Users\25795\AppData\Local\Temp\claude\C--Users-25795-OneDrive-Desktop-Projects-ChatGPT----MaterialRequirementChecker-M0\51264213-da27-4c2a-a667-1c2fa9b66312\scratchpad\shots\`，没有放进仓库：
+- **截了哪些：** 共 9 张，保存在会话临时目录 `C:\Users\25795\AppData\Local\Temp\<dir>\C--Users-25795-OneDrive-Desktop-Projects-ChatGPT----MaterialRequirementChecker-M0\51264213-da27-4c2a-a667-1c2fa9b66312\scratchpad\shots\`，没有放进仓库：
   - 聊天：中文 960×600 摘要、中文 960×600 明细、马来文 1280×720 摘要；
   - AI 报告：中文 960×600 摘要、英文 1280×720 展开明细；
   - 日报：中文 960×600 摘要和展开、马来文 1280×720 摘要、英文 1280×720 展开明细。

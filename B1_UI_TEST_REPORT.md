@@ -87,7 +87,7 @@ All runs used synthetic workbooks (`tests.fixtures`), temporary SQLite databases
 | Development 1 | `test_ui, m1, m2, m21, export_freshness, m31, m32a, m32b` | 232 run: 17 failures (all layout: entries moved to pages, a narrower top bar), 5 skipped | 351 s | `%TEMP%\MRC_B1_dev_run1.txt` |
 | Development 2 | `test_b1_ui` | 14 run: 3 failures (test expected the exact label; the label also carries a prefix) → fixed, then 14 OK | 16 s / 19 s | `%TEMP%\MRC_B1_dev_b1.txt` |
 | Development 3 | The 7 failing or adapted layout tests | 7 OK | 23.5 s | console |
-| **Final concentrated run — stopped by the system** | `test_b1_ui, ui, m1, m2, m21, export_freshness, m31, m32a, m32b, m32c, m32c_remediation, m32c_rereview, m32d, m32e, m4a, m4b, m4e` | **Incomplete.** Claude Code stopped it for low system memory (not a test failure) while the session was idle, during `test_m4a.HistoryWindowTests.test_rows_render_in_batches`. Completed before the stop: 380 tests — **374 ok, 5 skipped, 1 FAIL** (below). Not reached: the rest of `test_m4a`, all of `test_m4b` and `test_m4e`. There is no final summary line or total time. | — | `%TEMP%\MRC_B1_final.txt` (partial) |
+| **Final concentrated run — stopped by the system** | `test_b1_ui, ui, m1, m2, m21, export_freshness, m31, m32a, m32b, m32c, m32c_remediation, m32c_rereview, m32d, m32e, m4a, m4b, m4e` | **Incomplete.** AI assistant stopped it for low system memory (not a test failure) while the session was idle, during `test_m4a.HistoryWindowTests.test_rows_render_in_batches`. Completed before the stop: 380 tests — **374 ok, 5 skipped, 1 FAIL** (below). Not reached: the rest of `test_m4a`, all of `test_m4b` and `test_m4e`. There is no final summary line or total time. | — | `%TEMP%\MRC_B1_final.txt` (partial) |
 | Fix check | `test_m32c_rereview.ReadFailureUiTests` (4) + `test_b1_ui` (14) | **18 OK** | 24.8 s | `%TEMP%\MRC_B1_fix_run.txt` |
 
 Completed tests per module in the stopped run:
@@ -171,7 +171,7 @@ Screenshots were taken of the real `CheckerApp` window with `PrintWindow` (Windo
 - uses synthetic workbooks with zero, low, blank, text and duplicate stock, a missing threshold and a BOM material missing from Storage;
 - uses a temporary database, a real sync, a real alert evaluation and a real CHECK.
 
-Harness: `C:\Users\25795\AppData\Local\Temp\claude\C--Users-25795-OneDrive-Desktop-Projects-ChatGPT----MaterialRequirementChecker-M0\51264213-da27-4c2a-a667-1c2fa9b66312\scratchpad\b1_harness.py`.
+Harness: `C:\Users\25795\AppData\Local\Temp\<dir>\C--Users-25795-OneDrive-Desktop-Projects-ChatGPT----MaterialRequirementChecker-M0\51264213-da27-4c2a-a667-1c2fa9b66312\scratchpad\b1_harness.py`.
 
 **Final sweep:** 69 PNGs plus `metrics*.json` (window size, table heights, visibility of the key controls per shot), in `%TEMP%\MRC_B1_shots\final\`:
 

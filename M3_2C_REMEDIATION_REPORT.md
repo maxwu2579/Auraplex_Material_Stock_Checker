@@ -1,6 +1,6 @@
 # M3.2C — Remediation of the Codex review
 
-Date: 2026-10-21. Input: `M3_2C_CODEX_REVIEW.md` (NO-GO; P1-1, P1-2, P1-3, P2-1, P2-2). Repair by Claude Code on the uncommitted working tree (base `d0633fd` + accepted M4A + M3.2C). Nothing was committed, pushed or released. The real Excel files were only read. The user's real database was not opened or upgraded. M3.2D was not started. Re-review `M3_2C_CODEX_REREVIEW.md` found two remaining P1 gaps (P1-R1, P1-R2); their repair is the first section below. **Ready for Codex re-review**; this is not an independent acceptance.
+Date: 2026-10-21. Input: `M3_2C_CODEX_REVIEW.md` (NO-GO; P1-1, P1-2, P1-3, P2-1, P2-2). Repair by AI assistant on the uncommitted working tree (base `d0633fd` + accepted M4A + M3.2C). Nothing was committed, pushed or released. The real Excel files were only read. The user's real database was not opened or upgraded. M3.2D was not started. Re-review `M3_2C_CODEX_REREVIEW.md` found two remaining P1 gaps (P1-R1, P1-R2); their repair is the first section below. **Ready for Codex re-review**; this is not an independent acceptance.
 
 ## Re-review repair (2026-10-22): P1-R1 and P1-R2
 
